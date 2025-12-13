@@ -1,0 +1,14 @@
+[package]
+name = "aoc2"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+path = "src/lib.rs"
+test = true
+crate-type = ["lib"]
+
+[dependencies]
+itertools = "0.14.0"
+ndarray = "0.17.1"
+btree-range-map = "0.7.2"
