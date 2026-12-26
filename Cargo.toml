@@ -1,5 +1,5 @@
 [package]
-name = "aoc2"
+name = "aoc25"
 version = "0.1.0"
 edition = "2024"
 
@@ -12,3 +12,4 @@ crate-type = ["lib"]
 itertools = "0.14.0"
 ndarray = "0.17.1"
 btree-range-map = "0.7.2"
+rayon = "1.11.0"
